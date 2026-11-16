@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+data/raw/*
+data/augmented_dataset/*
+data/normalized_dataset/*
+release/*.tar.gz
+results/models/*
+!**/.gitkeep
+release/*.zip
