@@ -4,7 +4,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-SRC = Path("data/dataset/ft-DB")
+SRC = Path("data/dataset/ft-DB-heic")
 MAP_CSV = Path("data/rename_map.csv")
 CODES_CSV = Path("data/class_codes.csv")
 PATTERN = [("V1", "W"), ("V1", "B"), ("V2", "W"), ("V2", "B")]

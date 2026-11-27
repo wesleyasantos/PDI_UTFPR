@@ -10,6 +10,6 @@ results/models/*
 !**/.gitkeep
 release/*.zip
 # Fotos originais em HEIC (pesadas; ficam só localmente)
-data/dataset/ft-DB/
+data/dataset/ft-DB-heic/
 *.heic
 *.HEIC

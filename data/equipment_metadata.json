@@ -1,0 +1,74 @@
+{
+  "dataset": {
+    "name": "ft-DB",
+    "theme": "fruits",
+    "total_photos": 404,
+    "classes": 10
+  },
+  "device": {
+    "manufacturer": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "ios_version": "27.2.1"
+  },
+  "camera": {
+    "module": "câmera traseira principal (wide)",
+    "lens": "iPhone 15 Pro Max back triple camera 6.765mm f/1.78",
+    "focal_length_mm": 6.765,
+    "focal_length_35mm_equivalent_mm": 24,
+    "aperture_f_number": 1.78,
+    "zoom": "nenhum (1x)"
+  },
+  "capture_settings": {
+    "exposure_mode": "automático",
+    "exposure_program": "programa normal",
+    "white_balance": "automático",
+    "flash": "desligado",
+    "iso_range": [50, 1000],
+    "exposure_time_range_s": [0.00621, 0.025],
+    "exposure_time_range_fraction": ["1/161", "1/40"],
+    "metering_mode": "avaliação de padrão (402 fotos) e ponto (2 fotos)",
+    "gps_location": "não gravada nas fotos",
+    "note": "Como a exposição foi automática, o ISO e o tempo de exposição mudam de uma foto para outra."
+  },
+  "lighting": {
+    "type": "luz natural"
+  },
+  "acquisition": {
+    "date": "2026-11-16",
+    "start_time": "12:18:52",
+    "end_time": "13:32:24",
+    "utc_offset": "-03:00",
+    "photos_per_instance": 4,
+    "views": ["V1", "V2"],
+    "backgrounds": {
+      "W": "fundo claro",
+      "B": "fundo escuro"
+    }
+  },
+  "original_image": {
+    "format": "HEIC",
+    "bit_depth_per_channel": 8,
+    "color_mode": "RGB",
+    "color_profile": "Display P3",
+    "resolutions_px_width_x_height": {
+      "5712x4284": 96,
+      "4284x5712": 96,
+      "5712x3213": 66,
+      "3213x5712": 59,
+      "3024x4032": 59,
+      "4032x3024": 24,
+      "2268x4032": 2,
+      "5568x3132": 1,
+      "4032x2268": 1
+    },
+    "note": "A resolução muda de uma foto para outra por causa do modo de captura e da orientação do celular. As dimensões acima já estão com a orientação aplicada."
+  },
+  "processing_applied": {
+    "crop": "quadrado central (lado = menor dimensão da foto)",
+    "resize": "512x512 px, interpolação de Lanczos (corte e redução no mesmo passo)",
+    "output_format": "PNG",
+    "output_bit_depth_per_channel": 8,
+    "output_color_space": "sRGB (convertido do Display P3)",
+    "script": "scripts/crop_resize.py"
+  }
+}

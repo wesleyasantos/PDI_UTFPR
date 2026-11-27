@@ -18,8 +18,8 @@ import pillow_heif                                # faz o Pillow conseguir abrir
 pillow_heif.register_heif_opener()
 
 # pastas e arquivo que o script usa (dá para trocar --src e --dst no terminal)
-SRC_DEFAULT = Path("data/dataset/ft-DB")          # onde estão os HEIC já renomeados
-DST_DEFAULT = Path("data/dataset/ft-DB-png")      # onde vão ficar os PNG
+SRC_DEFAULT = Path("data/dataset/ft-DB-heic")     # onde estão os HEIC já renomeados
+DST_DEFAULT = Path("data/dataset/ft-DB")          # onde vão ficar os PNG
 CODES_CSV = Path("data/class_codes.csv")          # tabela com o número e o nome de cada classe
 
 # formato do nome das fotos: <CLASSID>-<SEQ>-V1|V2-B|W.heic, por exemplo 0-01-V1-W.heic
