@@ -115,14 +115,14 @@ def main() -> int:
 
     print(f"{len(jobs)} foto(s) a converter -> {a.dst} ({a.size}x{a.size}, PNG 8 bits, sRGB)")
 
-    # --- com --dry-run (ou se não tem nada para fazer) só mostro 5 exemplos e termino ---
+    # com --dry-run (ou se não tem nada para fazer) só mostro 5 exemplos e termino
     if a.dry_run or not jobs:
         for src, out, _ in jobs[:5]:
             print(f"  {src.name} -> {out.relative_to(a.dst)}")
         print("dry-run: nada foi gravado" if a.dry_run else "nada a fazer")
         return 0
 
-    # --- converte as fotos, várias ao mesmo tempo ---
+    # converte as fotos, várias ao mesmo tempo
     errors, warnings = [], []
     with ProcessPoolExecutor(max_workers=a.workers) as ex:
         # o map devolve os resultados na mesma ordem da lista, i é quantas já terminaram
@@ -137,11 +137,11 @@ def main() -> int:
     for e in errors:
         print(e)
 
-    # conferência final: todos os PNG têm que ter exatamente o tamanho pedido
+    # conferência final: todos os PNG têm que ter exatamente o mesmo tamanho
     dims = {Image.open(p).size for p in a.dst.rglob("*.png")}
     total = sum(1 for _ in a.dst.rglob("*.png"))
     print(f"{total} PNG em {a.dst} | dimensões distintas: {sorted(dims)} | erros: {len(errors)}")
-    # devolve 1 (deu problema) se teve erro ou se algum PNG ficou com tamanho diferente
+    # devolve 1 se teve erro ou se algum PNG ficou com tamanho diferente
     return 1 if errors or dims != {(a.size, a.size)} else 0
 
 
