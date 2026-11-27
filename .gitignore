@@ -9,3 +9,7 @@ release/*.tar.gz
 results/models/*
 !**/.gitkeep
 release/*.zip
+# Fotos originais em HEIC (pesadas; ficam só localmente)
+data/dataset/ft-DB/
+*.heic
+*.HEIC
