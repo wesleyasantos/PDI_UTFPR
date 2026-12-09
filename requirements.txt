@@ -9,3 +9,5 @@ torch
 torchvision
 tensorflow
 jupyter
+keras
+rembg[cpu]
